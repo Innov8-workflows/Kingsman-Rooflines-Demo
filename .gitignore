@@ -1,0 +1,7 @@
+# Whitelist: only the built page and the deploy workflow are published.
+# build.js, site.config.js, _src, _source and the handoff notes stay local.
+*
+!.gitignore
+!.github/
+!.github/**
+!index.html
